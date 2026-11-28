@@ -16,7 +16,7 @@
 <link href="../testers-elegant.css?v=20261119" rel="stylesheet"/>
 <!--seo:start-->
 <link href="https://www.sareal618.com/join" rel="canonical"/>
-<meta content="#1F2A5C" name="theme-color"/>
+<meta content="#20243A" name="theme-color"/>
 <link href="../img/favicon-32.png?v=20261110" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../img/apple-touch-icon.png?v=20261110" rel="apple-touch-icon"/>
 <meta content="website" property="og:type"/>
@@ -37,14 +37,14 @@
 <style>
   /* Join landing: navy and gold, using tokens already on the site. No motion. */
   #join-landing {
-    --te-navy: #20243A;
-    --navy: #1F2A5C;
-    --te-gold: #B18A4A;
-    --te-gold-t: #86672E;
-    --te-card: #FFFDFA;
-    --te-ink: #2B2F45;
-    --te-muted: #5D6072;
-    --te-line: #E3DDD3;
+    --te-navy: var(--rs-navy);
+    --navy: var(--rs-navy);
+    --te-gold: var(--rs-gold);
+    --te-gold-t: var(--rs-gold-t);
+    --te-card: var(--rs-card);
+    --te-ink: var(--rs-navy);
+    --te-muted: var(--rs-muted);
+    --te-line: var(--rs-line);
     --te-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
     --te-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     background: var(--navy);
@@ -71,7 +71,7 @@
     font: 600 .72rem/1 var(--te-sans);
     letter-spacing: .22em;
     text-transform: uppercase;
-    color: #E8D5A8;
+    color: var(--rs-on-dark);
   }
   #join-landing h1 {
     margin: 0 0 14px;
@@ -79,13 +79,13 @@
     font-weight: 600;
     font-size: clamp(1.8rem, 4.5vw, 2.5rem);
     line-height: 1.15;
-    color: #FFFDFA;
+    color: var(--rs-card);
   }
   #join-landing .join-lead {
     margin: 0 auto 32px;
     max-width: 36em;
     font: 400 1.08rem/1.55 var(--te-sans);
-    color: #E8E6DF;
+    color: var(--rs-ivory);
   }
   #join-landing .join-panel {
     text-align: left;
@@ -134,7 +134,7 @@
     border-radius: 999px;
     background: var(--navy);
     border: 1px solid var(--navy);
-    color: #FFFDFA !important;
+    color: var(--rs-card) !important;
     font: 600 1rem/1 var(--te-sans);
     letter-spacing: .02em;
     text-decoration: none;
@@ -161,7 +161,7 @@
     font: 500 1rem/1.5 var(--te-sans);
   }
   #join-landing .join-plan a {
-    color: #E8D5A8;
+    color: var(--rs-on-dark);
     text-decoration: underline;
     text-underline-offset: 3px;
   }
