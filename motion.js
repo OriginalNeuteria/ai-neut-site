@@ -68,7 +68,13 @@
     if (m) { var s2 = document.createElement("source"); s2.src = m; s2.type = "video/mp4"; v.appendChild(s2); }
     v.muted = true; v.load();
   }
-  function play(v) { load(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  function play(v) {
+    load(v);
+    // The learning-center calendar card plays once and holds the last frame.
+    if (v.ended && v.querySelector('source[src*="sareal618-learning-center-hero-v3"]')) return;
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
   var vids = Array.prototype.slice.call(document.querySelectorAll("video.lv"));
   vids.forEach(function (v) { v.muted = true; v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); });
   if (!reduce && hasIO) {
