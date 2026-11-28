@@ -18,7 +18,7 @@
 .atmosphere-reading p{font-size:1.02rem;line-height:1.75;margin:0 0 16px}
 .atmosphere-reading .eyebrow{text-align:left;font-size:.65rem;letter-spacing:.2em;margin:0;color:var(--rs-gold,#b18a4a)}
 .atmosphere-reading a{font-size:.85rem;text-underline-offset:5px}
-.atmosphere-scene .scene-number{font:500 11px var(--sans);letter-spacing:.15em;color:var(--rs-gold);position:absolute;right:6%;bottom:24px;z-index:1}
+.atmosphere-scene .scene-number{font:500 .875rem var(--sans);letter-spacing:.15em;color:var(--rs-gold-t);position:absolute;right:6%;bottom:24px;z-index:1}
 .atmosphere-lake{min-height:max(740px,62vw);padding:8% 6% 180px!important;display:flex;align-items:flex-start}
 .atmosphere-lake .atmosphere-layer{-webkit-mask-image:radial-gradient(ellipse 68% 80% at 69% 62%,#000 16%,rgba(0,0,0,.86) 48%,transparent 91%);mask-image:radial-gradient(ellipse 68% 80% at 69% 62%,#000 16%,rgba(0,0,0,.86) 48%,transparent 91%)}.atmosphere-lake .atmosphere-layer>img{filter:saturate(.88) brightness(.94)}
 .atmosphere-lake .atmosphere-reading{margin-top:3%;width:31%;padding-left:0;border-left:0}
