@@ -1,15 +1,15 @@
 /* Christmas sprigs + wreath + quiet snow (see christmas.js). Hidden unless <html class="christmas">.
    Colors follow the shared cream/navy/gold tokens (--rs-*) with safe fallbacks. Decorative only. */
 #xm-deco{display:none}
-html.christmas #xm-deco{display:block;position:absolute;left:0;right:0;top:0;height:0;z-index:3;pointer-events:none;overflow:visible;--cw:130px;--fallh:560px}
+html.christmas #xm-deco{display:block;position:absolute;left:0;right:0;top:0;width:100%;height:var(--fallh);z-index:3;pointer-events:none;overflow:clip;--cw:130px;--fallh:560px}
 #xm-deco *{pointer-events:none}
 #xm-deco svg{display:block;width:100%;height:100%;overflow:visible}
 #xm-deco .xm-corner{position:absolute;top:0;width:var(--cw);height:calc(var(--cw)*.7);opacity:.92}
 #xm-deco .xm-l{left:0}
 #xm-deco .xm-r{right:0}
 #xm-deco .xm-sprig{position:absolute;top:0;width:var(--cw);height:calc(var(--cw)*.62);filter:drop-shadow(0 2px 2px rgba(32,36,58,.18))}
-#xm-deco .xm-l .xm-sprig{left:-6px}
-#xm-deco .xm-r .xm-sprig{right:-6px}
+#xm-deco .xm-l .xm-sprig{left:0}
+#xm-deco .xm-r .xm-sprig{right:0}
 #xm-deco .xm-corner i{position:absolute;top:0;width:18px;height:23px;filter:drop-shadow(0 2px 2px rgba(32,36,58,.25));transform:translateY(10px) scale(calc(var(--cw)/110))}
 #xm-deco .xm-l i{left:calc(var(--x)*var(--cw)/130)}
 #xm-deco .xm-r i{right:calc(var(--x)*var(--cw)/130)}
@@ -20,9 +20,10 @@ html.christmas #xm-deco{display:block;position:absolute;left:0;right:0;top:0;hei
 @keyframes xm-sway{from{transform:translateX(calc(var(--sway)*-.5))}to{transform:translateX(calc(var(--sway)*.5))}}
 html.xm-still #xm-deco .xm-snow{display:none}
 .xm-toggle{display:none}
-html.christmas .xm-toggle{display:inline-flex;align-items:center;position:fixed;right:10px;bottom:10px;z-index:4;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rs-line,#E3DDD3);background:var(--rs-card,#FFFDFA);color:var(--rs-navy,#20243A);font:600 .8rem var(--sans,system-ui,sans-serif);box-shadow:0 2px 8px rgba(32,36,58,.1);cursor:pointer}
+html.christmas .xm-toggle{display:inline-flex;align-items:center;position:fixed;right:10px;bottom:10px;z-index:4;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rs-line,#E3DDD3);background:var(--rs-card,#FFFDFA);color:var(--rs-navy,#20243A);font:600 .8rem var(--sans,system-ui,sans-serif);box-shadow:0 2px 8px rgba(32,36,58,.1);cursor:pointer;appearance:none;-webkit-appearance:none;text-decoration:none}
 .xm-toggle:hover{border-color:var(--rs-gold,#B18A4A)}
 .xm-toggle:focus-visible{outline:2px solid var(--rs-navy,#20243A);outline-offset:2px}
+@media(max-width:720px){html.christmas .xm-toggle{position:static;right:auto;bottom:auto;z-index:auto;display:flex;width:max-content;margin:12px auto 16px;color:var(--rs-navy,#20243A);background:var(--rs-card,#FFFDFA);border-color:var(--rs-line,#E3DDD3)}}
 @media(max-width:860px){html.christmas #xm-deco{--cw:96px;--fallh:460px}}
 @media(max-width:560px){html.christmas #xm-deco{--cw:70px;--fallh:340px}}
 @media (prefers-reduced-motion: reduce){#xm-deco .xm-snow{display:none}#xm-deco .xm-flake,#xm-deco .xm-flake span{animation:none}.xm-toggle{display:none!important}}
