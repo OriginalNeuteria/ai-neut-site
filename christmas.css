@@ -1,30 +1,247 @@
-/* Christmas sprigs + wreath + quiet snow (see christmas.js). Hidden unless <html class="christmas">.
-   Colors follow the shared cream/navy/gold tokens (--rs-*) with safe fallbacks. Decorative only. */
+/* Christmas on the tester pages only. Active while <html class="christmas">.
+   Ivory / navy / gold cards, like the rest of the site, on a Royal Stewart ground.
+   Cormorant Garamond headings, Inter body. Decorative mountains, pine, and snow. */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap");
+
+html.christmas{
+  --rs-navy:#20243A;--rs-ivory:#F5F3F0;--rs-gold:#B18A4A;--rs-gold-t:#86672E;--rs-emerald:#31594A;
+  --rs-muted:#5D6072;--rs-line:#E3DDD3;--rs-card:#FFFDFA;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --t-bg:transparent;--t-bg2:transparent;--t-card:#FFFDFA;--t-ink:#20243A;--t-soft:#5D6072;
+  --t-purple:#20243A;--t-purple2:#31594A;--t-orange:#20243A;--t-orange2:#20243A;--t-sun:#B18A4A;--t-leaf:#31594A;
+  --t-line:#E3DDD3;--t-shadow:0 1px 0 rgba(32,36,58,.04);--t-head:var(--serif);--t-body:var(--sans);
+  --xm-red:#B5121B;
+  --xm-tartan:
+    repeating-linear-gradient(90deg,transparent 0 14px,rgba(11,31,59,.92) 14px 18px,transparent 18px 24px,rgba(255,255,255,.94) 24px 25px,transparent 25px 32px,rgba(15,74,46,.94) 32px 38px,transparent 38px 44px,rgba(242,209,90,.96) 44px 45px,transparent 45px 64px),
+    repeating-linear-gradient(0deg,transparent 0 14px,rgba(11,31,59,.92) 14px 18px,transparent 18px 24px,rgba(255,255,255,.94) 24px 25px,transparent 25px 32px,rgba(15,74,46,.94) 32px 38px,transparent 38px 44px,rgba(242,209,90,.96) 44px 45px,transparent 45px 64px);
+  color-scheme:light;
+  overflow-x:clip;
+  background-color:var(--xm-red);
+  background-image:var(--xm-tartan);
+}
+html.christmas body,
+html.christmas body.tp{
+  background-color:var(--xm-red)!important;
+  background-image:var(--xm-tartan)!important;
+  color:var(--rs-navy);
+  font-family:var(--sans);
+}
+
+/* Quiet snow. Clipped so the sprigs cannot widen the page. */
 #xm-deco{display:none}
-html.christmas #xm-deco{display:block;position:absolute;left:0;right:0;top:0;width:100%;height:var(--fallh);z-index:3;pointer-events:none;overflow:clip;--cw:130px;--fallh:560px}
+html.christmas #xm-deco{display:block;position:absolute;left:0;right:0;top:0;width:100%;height:var(--fallh);z-index:4;pointer-events:none;overflow:clip;--fallh:560px}
 #xm-deco *{pointer-events:none}
-#xm-deco svg{display:block;width:100%;height:100%;overflow:visible}
-#xm-deco .xm-corner{position:absolute;top:0;width:var(--cw);height:calc(var(--cw)*.7);opacity:.92}
-#xm-deco .xm-l{left:0}
-#xm-deco .xm-r{right:0}
-#xm-deco .xm-sprig{position:absolute;top:0;width:var(--cw);height:calc(var(--cw)*.62);filter:drop-shadow(0 2px 2px rgba(32,36,58,.18))}
-#xm-deco .xm-l .xm-sprig{left:0}
-#xm-deco .xm-r .xm-sprig{right:0}
-#xm-deco .xm-corner i{position:absolute;top:0;width:18px;height:23px;filter:drop-shadow(0 2px 2px rgba(32,36,58,.25));transform:translateY(10px) scale(calc(var(--cw)/110))}
-#xm-deco .xm-l i{left:calc(var(--x)*var(--cw)/130)}
-#xm-deco .xm-r i{right:calc(var(--x)*var(--cw)/130)}
 #xm-deco .xm-snow{position:absolute;left:0;right:0;top:0;height:var(--fallh);overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 #xm-deco .xm-flake{position:absolute;top:0;width:var(--sz);height:var(--sz);opacity:0;animation:xm-fall var(--dur) linear var(--delay) 2 both;will-change:transform,opacity}
 #xm-deco .xm-flake span{display:block;width:100%;height:100%;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(32,36,58,.14),0 1px 3px rgba(32,36,58,.16);animation:xm-sway calc(var(--dur)/3) ease-in-out var(--delay) 6 alternate both}
 @keyframes xm-fall{0%{opacity:0;transform:translateY(-20px)}10%{opacity:.9}85%{opacity:.8}100%{opacity:0;transform:translateY(var(--fallh))}}
 @keyframes xm-sway{from{transform:translateX(calc(var(--sway)*-.5))}to{transform:translateX(calc(var(--sway)*.5))}}
 html.xm-still #xm-deco .xm-snow{display:none}
+@media(max-width:860px){html.christmas #xm-deco{--fallh:460px}}
+@media(max-width:560px){html.christmas #xm-deco{--fallh:340px}}
+
+/* Blue Ridge band and corner pine, sitting on the tartan above the card. */
+html.christmas .xm-scene{position:absolute;left:0;right:0;top:0;height:168px;overflow:hidden;pointer-events:none;z-index:1}
+html.christmas .xm-ridges{display:block;width:100%;height:168px}
+html.christmas .xm-bough{position:absolute;top:4px;width:min(46vw,220px);height:auto}
+html.christmas .xm-bough.xm-l{left:0}
+html.christmas .xm-bough.xm-r{right:0;transform:scaleX(-1)}
+html.christmas .hero-t{position:relative;overflow:hidden;padding-top:176px!important;background:transparent!important}
+html.christmas .hero-grid{position:relative;z-index:2}
+html.christmas #join-landing{position:relative;overflow:hidden;background:transparent!important;padding-top:188px}
+
+/* Thanksgiving marks on these pages: sun, leaves, acorn, hearts. */
+html.christmas .floaties,
+html.christmas .peek,
+html.christmas #tartan-last-light{display:none!important}
+
+/* Chrome matches the rest of the site. */
+html.christmas nav{
+  background:#F5F3F0!important;
+  border-bottom:1px solid var(--rs-line)!important;
+}
+html.christmas nav a:not(.btn):not(.nav-signin),
+html.christmas body.tp nav a:not(.btn):not(.nav-signin),
+html.christmas nav .logo,
+html.christmas a.logo{color:var(--rs-navy)!important;font-family:var(--sans);font-weight:500}
+html.christmas nav a.nav-signin,
+html.christmas nav a.nav-signin:hover,
+html.christmas nav a.nav-signin:focus-visible{color:#F6E7C8!important}
+html.christmas a.logo{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--serif);font-weight:600;font-size:1.55rem;letter-spacing:.005em;text-decoration:none
+}
+html.christmas a.logo::before{
+  content:"";display:block;width:34px;height:34px;flex:none;border-radius:50%;
+  background:url("img/theme/crest.jpg?v=20261110") center/cover no-repeat
+}
+html.christmas nav .btn,
+html.christmas nav a.btn{
+  background:#20243A!important;color:#F5F3F0!important;border:0!important;border-radius:999px;
+  box-shadow:none!important;font-family:var(--sans);font-weight:500
+}
+html.christmas .tp h1,
+html.christmas .tp h2,
+html.christmas .tp h3{font-family:var(--serif);font-weight:600;color:var(--rs-navy);letter-spacing:-.01em}
+html.christmas .tp h2{color:var(--rs-navy)!important}
+html.christmas .tp h3{color:var(--rs-navy)!important}
+html.christmas .eyebrow,
+html.christmas .tp .eyebrow{color:var(--rs-gold-t)!important;font-family:var(--sans)!important;font-weight:600;letter-spacing:.18em}
+html.christmas .hero-t h1{color:var(--rs-navy)}
+html.christmas .hero-t h1 .grad{
+  background:none!important;-webkit-text-fill-color:var(--rs-navy);color:var(--rs-navy)!important
+}
+html.christmas .hero-t .sub,
+html.christmas .lede,
+html.christmas .tp .sm,
+html.christmas .tp p{color:var(--rs-muted)}
+html.christmas .tp a{color:var(--rs-navy)}
+html.christmas body.tp a.skip{background:#20243A!important;color:#F5F3F0!important}
+html.christmas .pillar{color:var(--rs-navy);font-family:var(--sans)}
+html.christmas .pillar span+span::before{color:var(--rs-gold)}
+
+/* Reading text sits on ivory cards, never on the tartan. */
+html.christmas body.tp section{background:transparent!important}
+html.christmas body.tp section .wrap,
+html.christmas .hero-grid>div:first-child{
+  background:var(--rs-card);
+  color:var(--rs-navy);
+  border:1px solid var(--rs-line);
+  border-radius:14px;
+  box-shadow:0 1px 0 rgba(32,36,58,.04)
+}
+html.christmas body.tp section .wrap{padding:28px 22px}
+html.christmas .hero-grid>div:first-child{padding:22px 20px 18px}
+html.christmas .step,
+html.christmas .feat,
+html.christmas .progress-card,
+html.christmas .today,
+html.christmas .phase,
+html.christmas .flyer,
+html.christmas .glass,
+html.christmas .fbc,
+html.christmas .privacy,
+html.christmas .needs,
+html.christmas .sharebar,
+html.christmas .nschool{
+  background:var(--rs-card)!important;
+  color:var(--rs-navy);
+  border-color:var(--rs-line)!important;
+  box-shadow:none
+}
+html.christmas .needs,
+html.christmas .sharebar{background:#F7F4EE!important}
+html.christmas .mic-spot{
+  background:var(--rs-card)!important;color:var(--rs-navy)!important;
+  border:1px solid var(--rs-line);box-shadow:none
+}
+html.christmas .mic-spot h3,
+html.christmas .mic-spot p,
+html.christmas .mic-spot .say,
+html.christmas .mic-spot .say::before{color:var(--rs-navy)!important}
+html.christmas .micbtn{background:#F1ECE4;box-shadow:none}
+html.christmas .waves i{background:var(--rs-gold)}
+html.christmas .art .frame{border-color:#fff;background:var(--rs-card)}
+html.christmas .art .bubble{background:var(--rs-card);color:var(--rs-navy)}
+html.christmas .art .tag{background:var(--rs-navy);color:#F5F3F0}
+html.christmas .nschool-peek{background:var(--rs-card)!important;border:1px solid var(--rs-line)!important}
+html.christmas .nschool-peek p{color:var(--rs-muted)!important}
+html.christmas .nschool-peek a{color:var(--rs-navy)!important}
+
+/* Navy buttons and gold eyebrows. No orange pills, no purple gradient. */
+html.christmas .tb,
+html.christmas .tb.p,
+html.christmas .tb.big,
+html.christmas .mic-spot .tb{
+  background:#20243A!important;color:#F5F3F0!important;border:0!important;
+  box-shadow:none!important;font-family:var(--sans);font-weight:600
+}
+html.christmas .tb.ghost,
+html.christmas .mic-spot .tb.ghost{
+  background:transparent!important;color:var(--rs-navy)!important;
+  border:1px solid rgba(32,36,58,.35)!important;box-shadow:none!important
+}
+html.christmas .pill{background:var(--rs-card);border:1px solid var(--rs-line);color:var(--rs-navy);font-family:var(--sans);font-weight:600}
+html.christmas .pill.hot{
+  background:transparent;border:0;color:var(--rs-gold-t);letter-spacing:.16em;text-transform:uppercase;
+  font:600 .78rem var(--sans);padding-left:0
+}
+html.christmas .step .n,
+html.christmas .today .dayn{background:var(--rs-navy)!important;color:#F5F3F0!important}
+html.christmas .phase{border-top-color:var(--rs-gold)!important}
+html.christmas .phase h3{color:var(--rs-navy)!important}
+html.christmas .day{color:var(--rs-navy);background:transparent}
+html.christmas .day .bx{border-color:#20243A!important;color:#20243A!important;transition:none}
+html.christmas .day[aria-pressed="true"] .bx{background:var(--rs-navy);color:#F5F3F0}
+html.christmas .track .fill{background:var(--rs-emerald)}
+html.christmas #rg stop:first-child{stop-color:#31594A}
+html.christmas #rg stop:last-child{stop-color:#B18A4A}
+html.christmas .qf{
+  background:var(--rs-card)!important;color:var(--rs-navy)!important;border:1px solid var(--rs-line)
+}
+html.christmas .qf h3,
+html.christmas .qf .num,
+html.christmas .qf .hint{color:var(--rs-navy)!important}
+html.christmas .qf .hint{background:#F1ECE4}
+html.christmas .qb h3{color:var(--rs-navy)!important}
+html.christmas .done-banner{background:var(--rs-navy)!important;color:#F5F3F0!important}
+html.christmas .feat .ic{background:#F1ECE4!important}
+html.christmas .counter div{background:var(--rs-card);border-color:var(--rs-line)}
+html.christmas .counter b{color:var(--rs-navy)}
+html.christmas .field label{font-family:var(--sans);color:var(--rs-navy)}
+html.christmas .field input{background:var(--rs-card);color:var(--rs-navy);border-color:var(--rs-line)}
+html.christmas .stk{color:var(--rs-navy);background:var(--rs-card)}
+html.christmas .stk[aria-checked="true"]{background:#E7E2D8;border-color:var(--rs-navy);color:var(--rs-navy)}
+
+/* Footer is the same navy band as the rest of the site, not tartan. */
+html.christmas footer,
+html.christmas body.tp footer{
+  background:#20243A!important;color:#DAD7CF!important;font-family:var(--sans)
+}
+html.christmas footer a,
+html.christmas body.tp footer a{color:#E3C891!important}
+html.christmas footer .social .s-lbl,
+html.christmas footer .social a.si{color:#F5F3F0!important}
+
+/* Join: the headline and the steps share one ivory card on the tartan. */
+html.christmas #join-landing .join-wrap{
+  position:relative;z-index:2;background:var(--rs-card);color:var(--rs-navy);
+  border:1px solid var(--rs-line);border-radius:14px;padding:28px 22px 32px
+}
+html.christmas #join-landing h1{color:var(--rs-navy)!important;font-family:var(--serif)}
+html.christmas #join-landing .join-eyebrow{color:var(--rs-gold-t)!important}
+html.christmas #join-landing .join-lead,
+html.christmas #join-landing .join-note,
+html.christmas #join-landing .join-panel p{color:var(--rs-muted)!important}
+html.christmas #join-landing .join-panel{background:transparent;box-shadow:none;padding:8px 0 0;color:var(--rs-navy)}
+html.christmas #join-landing .join-panel h2{color:var(--rs-navy)!important}
+html.christmas #join-landing .join-kicker{color:var(--rs-gold-t)}
+html.christmas #join-landing .join-plan a,
+html.christmas #join-landing .join-panel a:not(.join-btn){color:var(--rs-navy)!important}
+html.christmas #join-landing a.join-btn{background:#20243A!important;border-color:#20243A!important;color:#F5F3F0!important}
+html.christmas #join-landing a.join-btn-gold{background:transparent!important;color:var(--rs-navy)!important;border-color:var(--rs-gold-t)!important}
+
+/* Snow control. In flow under the footer up to 720px. Fixed on the desktop corner. */
 .xm-toggle{display:none}
-html.christmas .xm-toggle{display:inline-flex;align-items:center;position:fixed;right:10px;bottom:10px;z-index:4;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rs-line,#E3DDD3);background:var(--rs-card,#FFFDFA);color:var(--rs-navy,#20243A);font:600 .8rem var(--sans,system-ui,sans-serif);box-shadow:0 2px 8px rgba(32,36,58,.1);cursor:pointer;appearance:none;-webkit-appearance:none;text-decoration:none}
+html.christmas .xm-toggle{
+  display:inline-flex;align-items:center;position:fixed;right:10px;bottom:10px;z-index:5;
+  min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rs-line,#E3DDD3);
+  background:var(--rs-card,#FFFDFA);color:var(--rs-navy,#20243A);
+  font:600 .8rem var(--sans,Inter,system-ui,sans-serif);
+  box-shadow:0 2px 8px rgba(32,36,58,.1);cursor:pointer;appearance:none;-webkit-appearance:none;text-decoration:none
+}
 .xm-toggle:hover{border-color:var(--rs-gold,#B18A4A)}
 .xm-toggle:focus-visible{outline:2px solid var(--rs-navy,#20243A);outline-offset:2px}
-@media(max-width:720px){html.christmas .xm-toggle{position:static;right:auto;bottom:auto;z-index:auto;display:flex;width:max-content;margin:12px auto 16px;color:var(--rs-navy,#20243A);background:var(--rs-card,#FFFDFA);border-color:var(--rs-line,#E3DDD3)}}
-@media(max-width:860px){html.christmas #xm-deco{--cw:96px;--fallh:460px}}
-@media(max-width:560px){html.christmas #xm-deco{--cw:70px;--fallh:340px}}
-@media (prefers-reduced-motion: reduce){#xm-deco .xm-snow{display:none}#xm-deco .xm-flake,#xm-deco .xm-flake span{animation:none}.xm-toggle{display:none!important}}
-@media print{#xm-deco,.xm-toggle{display:none!important}}
+@media(max-width:720px){
+  html.christmas .xm-toggle{
+    position:static;right:auto;bottom:auto;z-index:auto;display:flex;width:max-content;
+    margin:12px auto 16px;color:var(--rs-navy,#20243A);background:var(--rs-card,#FFFDFA);border-color:var(--rs-line,#E3DDD3)
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  #xm-deco .xm-snow{display:none}
+  #xm-deco .xm-flake,#xm-deco .xm-flake span{animation:none}
+  .xm-toggle{display:none!important}
+}
+@media print{#xm-deco,.xm-scene,.xm-toggle{display:none!important}}
