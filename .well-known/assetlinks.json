@@ -1,1 +1,13 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.aineut.app","sha256_cert_fingerprints":["REPLACE_WITH_PLAY_APP_SIGNING_SHA256"]}}]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.use_as_origin"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aineut.app",
+      "sha256_cert_fingerprints": [
+        "33:EF:69:7B:B2:39:C5:B4:29:B6:DE:E3:69:FA:16:95:E0:80:03:9E:E3:6D:92:0B:30:C8:F6:0D:74:94:AC:DC",
+        "AE:2A:E6:6E:D5:7B:D8:C3:DA:80:C5:FA:19:8A:59:CC:11:57:65:7D:D2:0D:50:12:7C:4C:0D:4A:B2:45:5F:E9"
+      ]
+    }
+  }
+]
