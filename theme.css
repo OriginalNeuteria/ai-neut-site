@@ -294,3 +294,8 @@ body{background-color:#EDECF5;background-image:url("data:image/svg+xml,%3Csvg xm
 .founding-card p{color:#3c4158;font-size:1.02rem;line-height:1.65;margin:0 auto 18px;max-width:36em}
 .founding-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:8px 0 0!important}
 .founding-actions .btn{text-decoration:none}
+
+.quiet-link{display:inline-block;margin-top:8px;color:#20243a;font-family:var(--sans);font-weight:700;text-decoration:none;border-bottom:1.5px solid rgba(32,36,58,.28);padding-bottom:1px}
+.quiet-link:hover{color:#5B3A99;border-bottom-color:#5B3A99}
+.atmosphere-reading .quiet-link{color:#fff;border-bottom-color:rgba(255,255,255,.55)}
+.atmosphere-reading .quiet-link:hover{color:#FFD3A8;border-bottom-color:#FFD3A8}
