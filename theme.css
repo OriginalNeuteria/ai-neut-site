@@ -286,3 +286,11 @@ body{background-color:#EDECF5;background-image:url("data:image/svg+xml,%3Csvg xm
 /* school page: big rising Neut sits right of the CTA, clear of copy */
 .hero .newt-layer img.newt.school-newt{width:clamp(170px,17vw,230px)}
 @media(min-width:701px) and (max-width:1000px){.school-hero{padding-bottom:150px!important}.hero .newt-layer img.newt.school-newt{left:6%!important;width:170px}}
+
+/* founding band: match the rest of the homepage */
+#founding{padding:28px 6% 36px}
+.founding-card{max-width:680px;margin:0 auto;text-align:center;background:#fff;border:1px solid rgba(32,36,58,.12);border-radius:22px;padding:32px 26px 28px;box-shadow:0 10px 30px rgba(32,36,58,.06)}
+.founding-card h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2rem,5vw,2.8rem);line-height:1.1;color:#20243a;margin:0 0 14px}
+.founding-card p{color:#3c4158;font-size:1.02rem;line-height:1.65;margin:0 auto 18px;max-width:36em}
+.founding-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:8px 0 0!important}
+.founding-actions .btn{text-decoration:none}
