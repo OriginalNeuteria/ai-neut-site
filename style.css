@@ -26,9 +26,10 @@ nav .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px}a.logo{text-de
 :where(a){font-family:inherit}
 :where(a:any-link){color:var(--purple,#5B3A99);text-decoration-color:rgba(177,138,74,.7);text-underline-offset:3px}
 :where(a:any-link):hover{text-decoration-color:currentColor}
-.store-pills>li{display:contents}
+.store-pills>li:not(.store-pill){display:contents}
 .store-pills>li+li.store-pill{border-radius:var(--rs-r)}
-a.store-pill{text-decoration:none;color:var(--rs-navy,var(--ink));font-family:var(--sans,Inter,system-ui,sans-serif);cursor:pointer;transition:background .25s,border-color .25s,transform .25s}
+a.store-pill,a.store-pill:link,a.store-pill:visited,a.store-pill:hover,a.store-pill:focus,a.store-pill:active,a.store-pill *{text-decoration:none!important;text-decoration-line:none!important}
+a.store-pill{color:var(--rs-navy,var(--ink));font-family:var(--sans,Inter,system-ui,sans-serif);cursor:pointer;transition:background .25s,border-color .25s,transform .25s}
 a.store-pill:hover,a.store-pill:focus-visible{background:var(--lav,#F4EFFB);border-color:var(--purple,#5B3A99)}
 a.store-pill:focus-visible{outline:3px solid var(--purple,#5B3A99);outline-offset:3px}
 a.store-pill:active{transform:translateY(1px)}
