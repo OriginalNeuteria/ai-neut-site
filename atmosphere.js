@@ -91,7 +91,7 @@
         if(read)read.style.transition='none';
         scene.style.transition='none';
       }
-      if(read)read.style.backgroundColor=`rgba(245,243,240,${(1-v).toFixed(4)})`;
+      if(read)read.style.backgroundColor=`rgba(246,247,252,${(1-v).toFixed(4)})`;
       scene.style.setProperty('--field',v.toFixed(4));
     }
     function ratio(){
