@@ -1,4 +1,4 @@
-:root{--cream:#FFF8EC;--orange:#F28C28;--purple:#6B3FA0;--ink:#2E2340}
+:root{--cream:#FAFBFF;--orange:#BDB6F4;--purple:#6B3FA0;--ink:#2E2340}
 *{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:var(--cream);color:var(--ink)}
 nav{display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:#fff;border-bottom:3px solid var(--orange)}
 nav a{color:var(--purple);margin-left:18px;text-decoration:none;font-family:sans-serif}
@@ -12,8 +12,8 @@ section{padding:40px 6%}h2{color:var(--purple);text-align:center}
 .card{background:#fff;border-radius:14px;padding:20px;border-top:5px solid var(--orange);box-shadow:0 2px 8px #0001}
 .card h3{margin-top:0;color:var(--orange)}
 .badge{opacity:.6;border:2px dashed var(--purple);padding:10px 16px;border-radius:10px;font-family:sans-serif}
-footer{background:var(--purple);color:#fff;padding:24px 6%;font-family:sans-serif}footer a{color:#FFD9B0;margin-right:16px}
-.draft{background:#ffe0b3;padding:12px;border:2px solid var(--orange);font-family:sans-serif}
+footer{background:var(--purple);color:#fff;padding:24px 6%;font-family:sans-serif}footer a{color:#D7DAE8;margin-right:16px}
+.draft{background:#E5E7F1;padding:12px;border:2px solid var(--orange);font-family:sans-serif}
 nav .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px}a.logo{text-decoration:none;margin-left:0}
 .card ul,.card ol{padding-left:20px;line-height:1.5}
 @media(max-width:700px){.hero{flex-direction:column;text-align:center}.hero img{width:200px}nav{flex-direction:column;gap:8px}nav a{margin-left:10px}}
@@ -24,7 +24,7 @@ nav .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px}a.logo{text-de
 /*links-buttons:start*/
 /* Links use the page font and palette instead of browser-default blue/purple. Zero-specificity :where() so existing component styles still win. */
 :where(a){font-family:inherit}
-:where(a:any-link){color:var(--purple,#5B3A99);text-decoration-color:rgba(177,138,74,.7);text-underline-offset:3px}
+:where(a:any-link){color:var(--purple,#5B3A99);text-decoration-color:rgba(117,103,160,.7);text-underline-offset:3px}
 :where(a:any-link):hover{text-decoration-color:currentColor}
 .store-pills>li:not(.store-pill){display:contents}
 .store-pills>li+li.store-pill{border-radius:var(--rs-r)}

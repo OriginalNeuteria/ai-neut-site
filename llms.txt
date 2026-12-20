@@ -2,7 +2,7 @@
 
 Sαréal618 is a family organizer app from Sareal618 LLC. It is also written Sareal618 or Sareal.
 
-It includes a shared family calendar, a private family journal, a Household section (the Home organizer), and a Due list for school deadlines. There are no ads. There is no free tier; Base and Calendar include a 10-day free trial. It is made for ages 13 and up. The calendar and journal work in a desktop browser at https://app.sareal618.com.
+It includes a shared family calendar, a private family journal, a Household section (the Home organizer), and a Due list for school deadlines. There are no ads. Base and Calendar include a 10-day free trial. It is made for ages 13 and up. The calendar and journal work in a desktop browser at https://app.sareal618.com.
 
 The web app is at https://app.sareal618.com. The Android app is live on Google Play: https://sareal618.com/play. The iPhone and iPad app is in App Store review; until it arrives, iPhone and iPad can use the web app.
 
