@@ -1,0 +1,4 @@
+/* Woven-cloth pointer sheen (Dec 25, 2026). Decorative only: never blocks clicks or selection. */
+#cloth-sheen{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:24;mix-blend-mode:multiply;display:block}
+@media (pointer:coarse),(prefers-reduced-motion:reduce){#cloth-sheen{display:none}}
+@media print{#cloth-sheen{display:none!important}}
