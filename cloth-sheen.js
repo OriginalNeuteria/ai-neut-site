@@ -13,7 +13,7 @@
   const SIGMA = 105;    // dome width of the ball's push
   const FADE0 = 300;    // px where the fade toward flat begins
   const FAR = 620;      // px beyond which the cloth is flat
-  const PUSH = 34;      // px, strength of the outward displacement
+  const PUSH = 11;      // keeps peak displacement around 2-3px      // px, strength of the outward displacement
   const HS = 30;        // px of dome height represented by h = 1
   const BUCKETS = 12;
 
@@ -169,24 +169,24 @@
     }
 
     ctx.lineCap = 'butt';
-    ctx.lineWidth = 1;
+    ctx.lineWidth = 0.75;
     for (let i = 0; i < BUCKETS; i++) {
       const t = i / (BUCKETS - 1); // 0 = shadowed slope, 1 = lit slope
       const shade = (0.5 - t) * 2;  // +1 fully shadowed, -1 fully lit
       // warp: pine thread, darker in shadow
-      ctx.strokeStyle = 'rgba(62,92,78,' + (0.075 + Math.max(0, shade) * 0.07).toFixed(3) + ')';
+      ctx.strokeStyle = 'rgba(62,92,78,' + (0.045 + Math.max(0, shade) * 0.025).toFixed(3) + ')';
       ctx.stroke(warpP[i]);
       // weft: timber thread, crossing the warp
-      ctx.strokeStyle = 'rgba(122,99,78,' + (0.085 + Math.max(0, shade) * 0.07).toFixed(3) + ')';
+      ctx.strokeStyle = 'rgba(122,99,78,' + (0.055 + Math.max(0, shade) * 0.025).toFixed(3) + ')';
       ctx.stroke(weftP[i]);
     }
     // Sheen on the curved weave: warp catches a deep pine glint, weft a warm hearth-gold glint.
-    ctx.lineWidth = 1.4;
+    ctx.lineWidth = 1;
     for (let i = 0; i < BUCKETS; i++) {
       const s = (i / (BUCKETS - 1)) * Math.min(1, ball.amp * 1.4);
-      ctx.strokeStyle = 'rgba(49,89,74,' + (s * 0.55).toFixed(3) + ')';
+      ctx.strokeStyle = 'rgba(49,89,74,' + (s * 0.16).toFixed(3) + ')';
       ctx.stroke(warpHi[i]);
-      ctx.strokeStyle = 'rgba(160,118,52,' + (s * 0.75).toFixed(3) + ')';
+      ctx.strokeStyle = 'rgba(160,118,52,' + (s * 0.20).toFixed(3) + ')';
       ctx.stroke(weftHi[i]);
     }
   }

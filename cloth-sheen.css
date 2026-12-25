@@ -1,4 +1,10 @@
-/* Woven-cloth pointer sheen (Dec 25, 2026). Decorative only: never blocks clicks or selection. */
-#cloth-sheen{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:24;mix-blend-mode:multiply;display:block}
+/* Woven-cloth background sheen (Dec 25, 2026). Background layer only: sits behind all page content. */
+#cloth-sheen{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:-1;display:block}
+/* Keep the root canvas transparent so the body's own background propagates to the viewport,
+   underneath the z-index:-1 canvas. Body keeps its base color. */
+html{background-color:transparent !important}
+/* The hero's painted backdrop would otherwise cover the background canvas; keep its linen
+   pinstripe texture but let the solid base come from the page background underneath. */
+.stage-hero::before{background:repeating-linear-gradient(90deg,transparent 0 191px,rgba(177,138,74,.065) 191px 192px),var(--rs-weave,none),rgba(245,243,240,.5) !important}
 @media (pointer:coarse),(prefers-reduced-motion:reduce){#cloth-sheen{display:none}}
 @media print{#cloth-sheen{display:none!important}}
