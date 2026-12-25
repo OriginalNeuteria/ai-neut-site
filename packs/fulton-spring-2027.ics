@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sareal618 LLC//Charlies Home Organizer//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fulton County Spring 2027 School Calendar
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Official Spring 2027 dates for Fulton County Schools (Roswel
+ l\, Alpharetta\, Johns Creek\, Milton\, Sandy Springs). Free pack by Cha
+ rlie's Home Organizer — https://sareal618.com/calendars/fulton
+BEGIN:VEVENT
+UID:fulton-spring2027-01@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Fulton County: Winter Break — Schools Closed
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-02@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Fulton County: Professional Development / Teacher Workday (Studen
+ t Holiday)
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-03@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Fulton County: First Day of Second Semester (Students Return)
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-04@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Fulton County: Martin Luther King Jr. Holiday — Schools Closed
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-05@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Fulton County: February Break — Schools Closed
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nListed as 'Fall Break (schools closed)' in FCS official 2026-27 text P
+ DF.\n\nCoordinate pickups\, sports\, and family free-time windows in Cha
+ rlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pe
+ ts): https://sareal618.com/calendars/fulton\n\nOfficial source: https://
+ resources.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6
+ q5glavcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-06@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+SUMMARY:Fulton County: Professional Development / Teacher Workday (Studen
+ t Holiday)
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-07@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Fulton County: Holiday — Schools Closed
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-08@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Fulton County: Spring Break — Schools Closed
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-09@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Fulton County: Last Day of School
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/fulton\n\nOfficial source: https://resou
+ rces.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5gla
+ vcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-10@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Fulton County: Professional Development / Teacher Workday
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nFull Spring 2027 pack: https://sareal618.com/calendars/fulton\n\nOffic
+ ial source: https://resources.finalsite.net/images/v1746132446/fultonsch
+ oolsorg/kqqxnm6hmqm6q5glavcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSIO
+ N.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+BEGIN:VEVENT
+UID:fulton-spring2027-11@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Fulton County: Memorial Day — Offices Closed
+DESCRIPTION:Fulton County Schools — Spring 2027 official calendar date.\n
+ \nFull Spring 2027 pack: https://sareal618.com/calendars/fulton\n\nOffic
+ ial source: https://resources.finalsite.net/images/v1746132446/fultonsch
+ oolsorg/kqqxnm6hmqm6q5glavcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSIO
+ N.pdf
+URL:https://sareal618.com/calendars/fulton
+END:VEVENT
+END:VCALENDAR

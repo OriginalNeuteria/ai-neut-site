@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sareal618 LLC//Charlies Home Organizer//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dawson County Spring 2027 School Calendar
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Official Spring 2027 dates for Dawson County Schools (Dawson
+ ville\, Juno\, Amicalola). Free pack by Charlie's Home Organizer — https
+ ://sareal618.com/calendars/dawson
+BEGIN:VEVENT
+UID:dawson-spring2027-01@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Dawson County: Holiday Break (Dec 21–Jan 1)
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-02@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270106
+SUMMARY:Dawson County: Professional Learning / Teacher Workday (No School
+  for Students)
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-03@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Dawson County: Students Return / First Day of 2nd Semester
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-04@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Dawson County: MLK Jr. Day — Student/Staff Holiday
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-05@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Dawson County: Student/Staff Holiday
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-06@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Dawson County: Presidents' Day — Student/Staff Holiday
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-07@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Dawson County: Professional Learning / Teacher Workday (No School
+  for Students)
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-08@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Dawson County: Online Learning / K–12 Parent Conferences
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-09@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Dawson County: Spring Break
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-10@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Dawson County: Early Release Day / Last Day of School
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nCoordinate pickups\, sports\, and family free-time windows in Charlie'
+ s Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets): 
+ https://sareal618.com/calendars/dawson\n\nOfficial source: https://cdnsm
+ 5-ss7.sharpschool.com/UserFiles/Servers/Server_494561/File/FY27%20Final%
+ 20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+BEGIN:VEVENT
+UID:dawson-spring2027-11@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Dawson County: Professional Learning / Teacher Workday
+DESCRIPTION:Dawson County Schools — Spring 2027 official calendar date.\n
+ \nFull Spring 2027 pack: https://sareal618.com/calendars/dawson\n\nOffic
+ ial source: https://cdnsm5-ss7.sharpschool.com/UserFiles/Servers/Server_
+ 494561/File/FY27%20Final%20Calednar.pdf
+URL:https://sareal618.com/calendars/dawson
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sareal618 LLC//Charlies Home Organizer//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cherokee County Spring 2027 School Calendar
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Official Spring 2027 dates for Cherokee County School Distri
+ ct (Canton\, Woodstock\, Holly Springs\, Ball Ground\, Waleska). Free pa
+ ck by Charlie's Home Organizer — https://sareal618.com/calendars/cheroke
+ e
+BEGIN:VEVENT
+UID:cherokee-spring2027-01@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cherokee County: Holiday Break — Schools & District Closed (Dec 2
+ 1–Jan 1)
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-02@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Cherokee County: Student Holiday — Teacher Planning
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-03@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Cherokee County: First Day\, Second Semester (Students Return)
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-04@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Cherokee County: School & District Holiday (MLK Jr. Day)
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-05@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cherokee County: Conference Days — Early Release K–12
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-06@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:Cherokee County: February Holiday Break — Schools Closed
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-07@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Cherokee County: Remote Learning Day — Teacher Planning
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-08@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Cherokee County: Spring Break — Schools & District Closed
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-09@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Cherokee County: Last Day of School / End of Semester
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nCoordinate pickups\, sports\, and family free-time windows i
+ n Charlie's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members
+  + pets): https://sareal618.com/calendars/cherokee\n\nOfficial source: h
+ ttps://www.cherokeek12.net/calendar/2026-27-school-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-10@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Cherokee County: Teacher Post Planning (No School for Students)
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nFull Spring 2027 pack: https://sareal618.com/calendars/chero
+ kee\n\nOfficial source: https://www.cherokeek12.net/calendar/2026-27-sch
+ ool-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+BEGIN:VEVENT
+UID:cherokee-spring2027-11@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Cherokee County: School & District Holiday (Memorial Day)
+DESCRIPTION:Cherokee County School District — Spring 2027 official calend
+ ar date.\n\nFull Spring 2027 pack: https://sareal618.com/calendars/chero
+ kee\n\nOfficial source: https://www.cherokeek12.net/calendar/2026-27-sch
+ ool-year-calendar-text
+URL:https://sareal618.com/calendars/cherokee
+END:VEVENT
+END:VCALENDAR

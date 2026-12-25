@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sareal618 LLC//Charlies Home Organizer//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Forsyth County Spring 2027 School Calendar
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Official Spring 2027 dates for Forsyth County Schools (Cummi
+ ng\, Suwanee (Forsyth)\, Alpharetta (Forsyth)\, Gainesville (Forsyth)). 
+ Free pack by Charlie's Home Organizer — https://sareal618.com/calendars/
+ forsyth
+BEGIN:VEVENT
+UID:forsyth-spring2027-01@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Forsyth County: New Year's Day — Student/Staff Holiday
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-02@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Forsyth County: Professional Development (Student Holiday)
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-03@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Forsyth County: Students Return — Second Semester Begins
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-04@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Forsyth County: MLK Day — Student/Staff Holiday
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-05@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270216
+SUMMARY:Forsyth County: February Break — Student/Staff Holiday
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-06@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Forsyth County: Professional Development (Student Holiday)
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-07@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Forsyth County: K–12 Online Learning / Parent Conference
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-08@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Forsyth County: Professional Development (Student Holiday)
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-09@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Forsyth County: Spring Break — Student/Staff Holidays
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-10@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270515
+SUMMARY:Forsyth County: Online Learning — High Schools (9–12)
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nFull Spring 2027 pack: https://sareal618.com/calendars/forsyth\n\nOff
+ icial source: https://www.forsyth.k12.ga.us/calendar/2026-27-student-cal
+ endar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-11@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:Forsyth County: Online Learning — Graduating High Schools (9–12)
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nFull Spring 2027 pack: https://sareal618.com/calendars/forsyth\n\nOff
+ icial source: https://www.forsyth.k12.ga.us/calendar/2026-27-student-cal
+ endar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-12@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:Forsyth County: High School (9–12) Early Release — Exams
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nFull Spring 2027 pack: https://sareal618.com/calendars/forsyth\n\nOff
+ icial source: https://www.forsyth.k12.ga.us/calendar/2026-27-student-cal
+ endar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-13@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Forsyth County: Last Day of School & All Grades (K–12) Early Rele
+ ase
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nCoordinate pickups\, sports\, and family free-time windows in Charlie
+ 's Home Organizer ($1.99/mo for the first 3 months\, up to 12 family members + pets):
+  https://sareal618.com/calendars/forsyth\n\nOfficial source: https://www
+ .forsyth.k12.ga.us/calendar/2026-27-student-calendar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:forsyth-spring2027-14@sareal618.com
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Forsyth County: Teacher Post Planning (No School for Students)
+DESCRIPTION:Forsyth County Schools — Spring 2027 official calendar date.\
+ n\nFull Spring 2027 pack: https://sareal618.com/calendars/forsyth\n\nOff
+ icial source: https://www.forsyth.k12.ga.us/calendar/2026-27-student-cal
+ endar
+URL:https://sareal618.com/calendars/forsyth
+END:VEVENT
+END:VCALENDAR
