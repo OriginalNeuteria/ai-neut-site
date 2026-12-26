@@ -100,3 +100,32 @@
   .hero-visual .stage::before{left:-9px;height:36px;box-shadow:0 44px 0 #343836}
   .hero-visual .stage::after{right:-9px;height:32px}
 }
+
+/* Dec 26, 2026: on phones, place the showcase phone below the week card instead of over it. */
+@media (max-width:700px){
+  .hero-visual{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-bottom:18px;
+  }
+  .hero-visual .laptop{width:100%;margin:0}
+  .stage-hero .hero-visual .stage{
+    position:relative;
+    right:auto;
+    top:auto;
+    width:min(230px,64%);
+    margin:26px auto 0;
+  }
+  .hero-visual .thumbs{justify-content:center}
+  .hero-visual .stage .slide .chip{
+    left:50%;
+    right:auto;
+    transform:translateX(-50%);
+    max-width:calc(100% - 20px);
+    white-space:normal;
+    text-align:center;
+    line-height:1.2;
+    box-sizing:border-box;
+  }
+}

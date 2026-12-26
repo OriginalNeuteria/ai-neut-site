@@ -49,4 +49,11 @@
 @keyframes fxSheet{from{opacity:0;transform:translateY(14px) rotate(-2.6deg)}to{opacity:1;transform:rotate(-1.6deg)}}
 @keyframes fxCard{from{opacity:0;transform:translateY(14px) rotate(5deg)}to{opacity:1;transform:rotate(3.2deg)}}
 @media(max-width:1000px) and (min-width:701px){.hero-media .fx-journal{display:none}.hero-media .fx-sheet-wrap{width:100%}}
-@media(max-width:700px){.hero-media .fx-music{position:relative;left:auto;bottom:auto;width:min(94%,360px);height:118px;margin:150px auto 22px}.hero-media .fx-journal{display:none!important}.hero-media .fx-sheet-wrap{width:100%}.hero-media .fx-sheet{padding:8px 10px 6px}.hero-media .fx-sheet::before{inset:4px}.hero-media .fx-sheet::after{inset:6px}.hero-media .fx-journal{width:42%;height:66%;padding:10px 8px 8px 34px;background-image:repeating-linear-gradient(transparent 0 16px,rgba(32,36,58,.085) 16px 17px);background-position:0 26px}.hero-media .fx-journal::before{left:26px}.hero-media .fx-j-date{font-size:.5rem;margin-bottom:3px}.hero-media .fx-j-line{font-size:.76rem;line-height:17px}}
+@media(max-width:700px){.hero-media .fx-music{position:relative;left:auto;bottom:auto;width:min(94%,360px);height:118px;margin:22px auto 20px}.hero-media .fx-journal{display:none!important}.hero-media .fx-sheet-wrap{width:100%}.hero-media .fx-sheet{padding:8px 10px 6px}.hero-media .fx-sheet::before{inset:4px}.hero-media .fx-sheet::after{inset:6px}.hero-media .fx-journal{width:42%;height:66%;padding:10px 8px 8px 34px;background-image:repeating-linear-gradient(transparent 0 16px,rgba(32,36,58,.085) 16px 17px);background-position:0 26px}.hero-media .fx-journal::before{left:26px}.hero-media .fx-j-date{font-size:.5rem;margin-bottom:3px}.hero-media .fx-j-line{font-size:.76rem;line-height:17px}}
+
+/* Dec 26, 2026: close the empty band between the feature list and the sheet music on phones. */
+@media(max-width:700px){
+  #fx-hero.fx-show{padding-bottom:12px}
+  .hero.hero-media{padding-top:8px}
+  .hero-media .fx-music{margin-top:8px;margin-bottom:14px}
+}
