@@ -1,0 +1,102 @@
+/* Phone overlay matched to the live How It Works walkthrough bezel.
+   Dark warm charcoal body (#1C201E), warm gray rim (#58544E),
+   side keys (#343836), thin speaker slit, soft warm shadow.
+   Screen content, thumbs, and tour slides stay unchanged. */
+
+/* Hero showcase phone, beside the laptop */
+.hero-visual .stage .screen{
+  overflow:visible;
+  border-radius:26px;
+  background:#1C201E;
+  box-shadow:
+    0 0 0 8px #1C201E,
+    0 0 0 9.5px #58544E,
+    6px 22px 36px rgba(31,36,33,.28),
+    2px 8px 16px rgba(31,36,33,.16);
+}
+.hero-visual .stage .screen .slide{
+  border-radius:26px;
+  overflow:hidden;
+}
+.hero-visual .stage .screen::before{
+  content:"";
+  position:absolute;
+  z-index:4;
+  left:50%;
+  top:-6px;
+  width:34px;
+  height:3px;
+  margin-left:-17px;
+  border-radius:3px;
+  background:#4A4E4C;
+  pointer-events:none;
+}
+.hero-visual .stage::before,
+.hero-visual .stage::after{
+  content:"";
+  position:absolute;
+  z-index:3;
+  pointer-events:none;
+  width:3px;
+  background:#343836;
+}
+.hero-visual .stage::before{
+  left:-11px;
+  top:18%;
+  height:46px;
+  border-radius:2px 0 0 2px;
+  box-shadow:0 56px 0 #343836;
+}
+.hero-visual .stage::after{
+  right:-11px;
+  top:22%;
+  height:40px;
+  border-radius:0 2px 2px 0;
+}
+
+/* Feature-tour phone */
+#tour .phone{
+  --bezel:11px;
+  --screen-r:28px;
+  background:
+    linear-gradient(#4A4E4C,#4A4E4C) center 4px / 46px 3px no-repeat,
+    #1C201E;
+  border:1.5px solid #58544E;
+  box-shadow:
+    6px 22px 40px rgba(31,36,33,.26),
+    2px 8px 16px rgba(31,36,33,.14);
+}
+#tour .phone::before{
+  left:-3px;
+  width:3px;
+  background:#343836;
+  box-shadow:none;
+}
+#tour .phone::after{
+  right:-3px;
+  width:3px;
+  background:#343836;
+  box-shadow:none;
+}
+#tour .screen{
+  border-radius:var(--screen-r);
+  background:#1C201E;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);
+}
+#tour .phone .scr-slide::after{
+  background:none;
+  box-shadow:none;
+}
+@media (max-width:860px){
+  #tour .phone{--bezel:9px;--screen-r:24px}
+  .hero-visual .stage .screen{
+    border-radius:22px;
+    box-shadow:
+      0 0 0 6px #1C201E,
+      0 0 0 7.5px #58544E,
+      4px 16px 28px rgba(31,36,33,.26);
+  }
+  .hero-visual .stage .screen .slide{border-radius:22px}
+  .hero-visual .stage::before{left:-9px;height:36px;box-shadow:0 44px 0 #343836}
+  .hero-visual .stage::after{right:-9px;height:32px}
+}
