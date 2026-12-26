@@ -170,7 +170,7 @@ html.motion .words .w>span{transform:translateY(105%);transition:transform .8s v
 html.motion .words.in .w>span{transform:none}
 
 /* Blur-to-sharp key lines */
-html.motion .blurin{filter:blur(10px);opacity:.15;transition:filter 1s var(--ease),opacity 1s var(--ease)}
+html.motion .blurin{filter:none;opacity:1}
 html.motion .blurin.in{filter:none;opacity:1}
 
 /* Fanned phone mockups (Maggie) */
