@@ -1,4 +1,4 @@
-/* Sαréal618 site-wide motion layer. Loaded after style.css on every page. */
+/* Charlie's Home Organizer site-wide motion layer. Loaded after style.css on every page. */
 :root{--ease:cubic-bezier(.2,.7,.2,1);--lift:0 14px 34px rgba(46,35,64,.16),0 3px 8px rgba(46,35,64,.08);--rest:0 2px 8px rgba(46,35,64,.07)}
 html{scroll-behavior:smooth}
 body{overflow-x:clip}

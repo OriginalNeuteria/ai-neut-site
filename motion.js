@@ -1,4 +1,4 @@
-/* Sαréal618 site-wide motion. Vanilla JS, no build step. */
+/* Charlie's Home Organizer site-wide motion. Vanilla JS, no build step. */
 (function () {
   "use strict";
   var root = document.documentElement;
