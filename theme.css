@@ -1,4 +1,4 @@
-/* Sαréal618 template refresh (Oct 2026). Loads after style.css + motion.css; restyles only — no motion rules removed. */
+/* Charlie's Home Organizer template refresh (Oct 2026). Loads after style.css + motion.css; restyles only — no motion rules removed. */
 :root{--cream:#FBF8F4;--lav:#F4EFFB;--lav2:#E8DFF7;--lav3:#CFC2EC;--purple:#5B3A99;--ink:#2B2350;--muted:#544B6B;--navy:#1F2A5C;--orange:#A84B07;--orange-hi:#F28C28;--orange-soft:#FFB870;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}
 body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55}
 h1,h2,h3{font-family:var(--serif);color:var(--ink);letter-spacing:-.01em}
