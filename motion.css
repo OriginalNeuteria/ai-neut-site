@@ -299,7 +299,7 @@ html.motion .mock .chip[data-at]{transform:translate(-50%,14px)}html.motion .moc
   --screen-r:min(2.8vh, 26px);
 }
 #tour .phone:not(:has(.scr-slide:nth-child(n+2).on)) .screen{
-  aspect-ratio:780/1688;
+  aspect-ratio:720/1284;
 }
 #tour .phone:not(:has(.scr-slide:nth-child(n+2).on)) .scr-slide:first-child video{
   object-fit:contain;
